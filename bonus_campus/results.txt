@@ -1,0 +1,20 @@
+MiniLM: indexed 3 campus documents.
+Nomic: indexed 3 campus documents.
+
+MiniLM
+How long can I keep a borrowed book? -> library.txt (expected library.txt)
+Can I book a room to study with friends? -> library.txt (expected library.txt)
+When does the final bus leave the main gate? -> shuttle.txt (expected shuttle.txt)
+What do I need to board the bus? -> shuttle.txt (expected shuttle.txt)
+Who can help me get back into my student account? -> it.txt (expected it.txt)
+Where can I go for help with the portal? -> it.txt (expected it.txt)
+Top-1 retrieval accuracy: 6/6
+
+Nomic
+How long can I keep a borrowed book? -> library.txt (expected library.txt)
+Can I book a room to study with friends? -> library.txt (expected library.txt)
+When does the final bus leave the main gate? -> shuttle.txt (expected shuttle.txt)
+What do I need to board the bus? -> shuttle.txt (expected shuttle.txt)
+Who can help me get back into my student account? -> it.txt (expected it.txt)
+Where can I go for help with the portal? -> it.txt (expected it.txt)
+Top-1 retrieval accuracy: 6/6
