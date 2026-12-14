@@ -31,12 +31,8 @@ passages. The interface displays both the answer and the retrieved context.
 
 ![Advanced Frankenstein RAG demo](advanced_rag/advanced_rag.png)
 
-During an additional test, the app retrieved a relevant passage about Henry
-Clerval, but the generated answer attributed a family relationship that the
-passage did not support. This showed why each answer should be checked
-against the retrieved context.
 
-## 3. Bonus — Campus Services RAG
+## 3. Extra Done — Campus Services RAG
 
 The bonus application uses three fictional campus documents about library,
 shuttle, and IT services. It creates separate Chroma collections for MiniLM
