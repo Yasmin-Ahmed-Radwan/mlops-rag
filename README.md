@@ -61,36 +61,3 @@ departure. These scores describe retrieval on this three-document dataset.
 ![Campus Services RAG shuttle demo](bonus_campus/bonus_rag.png)
 
 Additional captures: [library question](bonus_campus/bonus_library.png) and [IT question](bonus_campus/bonus_it.png). In the library capture, the app retrieved the correct document and gave the 14-day borrowing period, then added an unnecessary abstention sentence. The 6/6 scores measure retrieval only.
-
-## Setup and run
-
-Install and start Ollama. From the project folder, set up Python and pull
-the two Ollama models:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt ollama
-ollama pull gemma3:4b
-ollama pull nomic-embed-text
-```
-
-The submission includes the Simple and Advanced Chroma indexes. To run
-each demo, execute its command from the project folder:
-
-| Demo | Command | Local address |
-| --- | --- | --- |
-| Simple RAG | `(cd simple_rag && python app/main_simple.py)` | http://127.0.0.1:8000 |
-| Advanced RAG | `(cd advanced_rag && python app/main_advanced.py)` | http://127.0.0.1:8001 |
-| Campus Services RAG | `python bonus_campus/app.py` | http://127.0.0.1:8002 |
-
-To rebuild the Simple index, run `(cd simple_rag/src && python ingest.py)`.
-To rebuild the Advanced index, run `(cd advanced_rag && python src/ingest_advanced.py)`.
-The Campus app builds its indexes from the included files on launch.
-To repeat the bonus evaluation, run `python bonus_campus/app.py --evaluate`.
-
-## References
-
-1. Course handout, *MLOps Lab 6.pdf*, pp. 7–15.
-2. Course starter data, `simple_rag/docs/company_policy.txt`.
-3. Mary Shelley, *Frankenstein*, [Project Gutenberg ebook #84](https://www.gutenberg.org/ebooks/84).
